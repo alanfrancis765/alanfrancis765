@@ -69,16 +69,13 @@ class Alan:
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alanfrancis765&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alanfrancis765&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages" />
+  <img src="https://img.shields.io/github/followers/alanfrancis765?style=for-the-badge&logo=github&color=8b5cf6&labelColor=0d1117" alt="followers" />
+  <img src="https://img.shields.io/github/stars/alanfrancis765?style=for-the-badge&logo=github&color=22c55e&labelColor=0d1117" alt="stars" />
+  <img src="https://img.shields.io/github/created-at/alanfrancis765?style=for-the-badge&logo=github&label=joined&color=3b82f6&labelColor=0d1117" alt="joined" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=alanfrancis765&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alanfrancis765&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="trophies" />
 </p>
 
 ---
