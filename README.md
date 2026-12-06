@@ -103,9 +103,6 @@ Open to collaborating on **AI/ML projects, robotic systems, and hackathons.**
   <a href="mailto:alanfrancis347@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
- 
-    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me A Coffee"/>
-  </a>
 </p>
 
 <p align="center">
